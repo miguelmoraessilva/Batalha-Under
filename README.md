@@ -37,7 +37,7 @@ Por ser um projeto estático (HTML, CSS e JS), não é necessária nenhuma insta
 
 1. Faça o download ou clone este repositório:
    ```bash
-   git clone https://github.com/seu-usuario/batalha-under.git
+   git clone https://github.com/miguelmoraessilva/Batalha-Under.git
    ```
 2. Acesse a pasta do projeto:
    ```bash
